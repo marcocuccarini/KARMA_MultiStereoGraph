@@ -1,0 +1,11 @@
+bert-score
+nltk
+numpy
+openai
+pandas
+rouge-score
+sacrebleu
+scipy
+sentence-transformers
+torch
+scikit-learn

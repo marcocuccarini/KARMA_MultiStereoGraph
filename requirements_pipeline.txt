@@ -1,0 +1,9 @@
+# Only for re-running the static pipeline (run_it_completion.py). Also needs Ollama installed with
+# gemma3:4b, qwen3:8b and gpt-oss:20b pulled, and static/code/kg/ copied from the implicit-KG-exploration repo.
+-r requirements.txt
+ollama>=0.4.0
+rdflib
+requests
+SPARQLWrapper
+langdetect
+tqdm

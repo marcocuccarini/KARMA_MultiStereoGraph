@@ -1,0 +1,15 @@
+rdflib
+sentence-transformers
+numpy
+ollama>=0.4.0
+# Ollama-backend entropy (implicit_explanation/ollama_client.py) needs
+# logprobs=/top_logprobs= support on ollama.chat(), added to the ollama
+# Python package and to the Ollama server itself around v0.12.11.
+# Upgrade with: pip install -U ollama (and update the Ollama server app too).
+# Gemma 4 support landed in Transformers well after 4.45; if you see
+# "Unrecognized configuration class" or "gemma4" import errors when loading
+# a Gemma 4 checkpoint, run: pip install -U transformers accelerate
+transformers>=4.45.0
+accelerate>=0.34.0
+torch
+bitsandbytes>=0.43.0; platform_system != "Darwin"
